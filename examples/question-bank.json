@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "release": "2.4.0",
+  "holdout_ids": [],
+  "holdout_answer_hashes": [],
+  "cases": [
+    {
+      "case_id": "DEMO-01",
+      "kind": "history",
+      "source_id": "201",
+      "url": "https://example.invalid/demo/201",
+      "date": "2026-01-01",
+      "question": "木工店拍短视频怎么找选题？",
+      "quote": "先找顾客反复问的一个问题，用实物拍一条短片验证。",
+      "condition": "手边有实物，并能找到顾客反复提问的内容。",
+      "tags": ["木工", "顾客", "选题"],
+      "group": "选题"
+    }
+  ]
+}

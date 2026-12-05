@@ -1,0 +1,13 @@
+{
+  "account_id": "",
+  "group_id": "",
+  "tag_id": "",
+  "excluded_topic_ids": [],
+  "zsxq_cli": "zsxq-cli",
+  "endpoint": "http://127.0.0.1:8794/v1/chat/completions",
+  "model": "",
+  "materials": "materials.json",
+  "question_bank": null,
+  "official_evidence": null,
+  "state_dir": "state"
+}
